@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bloom is a women-only gym with strength, cardio and mind + body classes in a safe, supportive space."
+    />
+    <title>Bloom | Women-Only Gym</title>
+    <script>
+      document.documentElement.dataset.theme =
+        localStorage.getItem("theme") ||
+        (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    </script>
+    <link rel="stylesheet" href="duh.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container bar">
+        <a href="index.html" class="brand">Bloom<span>.</span></a>
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          aria-expanded="false"
+          aria-controls="nav"
+          aria-label="Toggle menu"
+        >
+          &#9776;
+        </button>
+        <nav id="nav" class="nav" aria-label="Main">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="#programs">Programs</a>
+          <a href="#classes">Classes</a>
+          <a href="join.html">Join</a>
+          <button
+            class="theme-btn"
+            id="themeBtn"
+            aria-label="Switch to dark theme"
+          >
+            &#9790;
+          </button>
+          <a href="join.html" class="btn">Start Your Journey</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">
+              Strong body. Calm mind. <b>Unstoppable you.</b>
+            </p>
+            <h1>Feel<br />Strong.<br /><em>Live Better.</em></h1>
+            <p class="lead">
+              A women-only gym where you can train, stretch and grow at your own
+              pace, with coaches who cheer you on.
+            </p>
+            <a href="join.html" class="btn">Start Your Journey &rarr;</a>
+            <p class="trust">
+              Trusted by 1,000+ members &middot;
+              <span class="stars" aria-hidden="true"
+                >&#9733;&#9733;&#9733;&#9733;&#9733;</span
+              >
+              4.9/5
+            </p>
+          </div>
+          <img
+            src="assets/0.jpeg"
+            alt="A woman stretching on a mat in a bright gym studio"
+            width="600"
+            height="700"
+            fetchpriority="high"
+          />
+        </div>
+      </section>
+
+      <section id="programs" class="section">
+        <div class="container">
+          <p class="eyebrow">Signature programs</p>
+          <h2>Programs Designed For You</h2>
+          <div class="grid">
+            <article class="card">
+              <img
+                src="assets/1.jpeg"
+                alt="Woman lifting a dumbbell in the gym"
+                width="400"
+                height="260"
+                loading="lazy"
+              />
+              <h3>Personal Training</h3>
+              <p>
+                1-on-1 programs built around your goals, lifestyle and fitness
+                level.
+              </p>
+            </article>
+            <article class="card">
+              <img
+                src="assets/2.jpeg"
+                alt="Woman meditating in a yoga pose"
+                width="400"
+                height="260"
+                loading="lazy"
+              />
+              <h3>Mind + Body</h3>
+              <p>
+                Improve mobility, reduce stress and build a stronger mind-body
+                connection.
+              </p>
+            </article>
+            <article class="card">
+              <img
+                src="assets/3.jpeg"
+                alt="Healthy bowl of salad with grilled salmon and avocado"
+                width="400"
+                height="260"
+                loading="lazy"
+              />
+              <h3>Wellness Coaching</h3>
+              <p>
+                Sustainable habits, better nutrition and accountability to help
+                you thrive.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="classes" class="section alt">
+        <div class="container">
+          <p class="eyebrow">This week</p>
+          <h2>Find Your Class</h2>
+          <div class="filters" role="group" aria-label="Filter classes">
+            <button class="chip active" data-filter="all">All</button>
+            <button class="chip" data-filter="strength">Strength</button>
+            <button class="chip" data-filter="cardio">Cardio</button>
+            <button class="chip" data-filter="mind">Mind + Body</button>
+          </div>
+          <ul class="grid classes">
+            <li class="card pad" data-cat="strength">
+              <h3>Iron Girls</h3>
+              <p>Mon &amp; Thu &middot; 6:00 AM</p>
+              <small>Strength</small>
+            </li>
+            <li class="card pad" data-cat="cardio">
+              <h3>Dance Burn</h3>
+              <p>Tue &amp; Sat &middot; 5:30 PM</p>
+              <small>Cardio</small>
+            </li>
+            <li class="card pad" data-cat="mind">
+              <h3>Sunrise Yoga</h3>
+              <p>Wed &amp; Sun &middot; 7:00 AM</p>
+              <small>Mind + Body</small>
+            </li>
+            <li class="card pad" data-cat="strength">
+              <h3>Glute Lab</h3>
+              <p>Fri &middot; 6:00 PM</p>
+              <small>Strength</small>
+            </li>
+            <li class="card pad" data-cat="cardio">
+              <h3>HIIT Express</h3>
+              <p>Mon &amp; Wed &middot; 5:00 PM</p>
+              <small>Cardio</small>
+            </li>
+            <li class="card pad" data-cat="mind">
+              <h3>Stretch &amp; Restore</h3>
+              <p>Thu &middot; 7:30 PM</p>
+              <small>Mind + Body</small>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="container">
+          <h2>Build a body.<br />Create a life.</h2>
+          <p>
+            Personalized approach &middot; Real results that last &middot;
+            Support every step of the way
+          </p>
+          <a href="join.html" class="btn light">Book a Session</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container foot">
+        <p>&copy; 2026 Bloom Women's Gym</p>
+        <p>&ldquo;The strongest project you'll ever work on is you.&rdquo;</p>
+        <nav aria-label="Footer">
+          <a href="index.html">Home</a> <a href="join.html">Join</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

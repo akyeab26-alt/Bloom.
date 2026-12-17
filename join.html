@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Choose a Bloom membership plan and join our women-only gym."
+    />
+    <title>Join | Bloom Women-Only Gym</title>
+    <script>
+      document.documentElement.dataset.theme =
+        localStorage.getItem("theme") ||
+        (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    </script>
+    <link rel="stylesheet" href="duh.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container bar">
+        <a href="index.html" class="brand">Bloom<span>.</span></a>
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          aria-expanded="false"
+          aria-controls="nav"
+          aria-label="Toggle menu"
+        >
+          &#9776;
+        </button>
+        <nav id="nav" class="nav" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="index.html#programs">Programs</a>
+          <a href="index.html#classes">Classes</a>
+          <a href="join.html" aria-current="page">Join</a>
+          <button
+            class="theme-btn"
+            id="themeBtn"
+            aria-label="Switch to dark theme"
+          >
+            &#9790;
+          </button>
+          <a href="#signup" class="btn">Start Your Journey</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <p class="eyebrow">Membership</p>
+          <h1 class="h1-sm">Pick Your Plan</h1>
+          <div class="grid">
+            <article class="card pad">
+              <h2>Starter</h2>
+              <p class="price">GH₵150<small>/month</small></p>
+              <ul class="ticks">
+                <li>Gym floor access</li>
+                <li>2 classes per week</li>
+                <li>Women-only locker room</li>
+              </ul>
+            </article>
+            <article class="card pad featured">
+              <h2>Bloom</h2>
+              <p class="price">GH₵280<small>/month</small></p>
+              <ul class="ticks">
+                <li>Unlimited classes</li>
+                <li>Monthly coach check-in</li>
+                <li>Nutrition guide</li>
+              </ul>
+            </article>
+            <article class="card pad">
+              <h2>Elite</h2>
+              <p class="price">GH₵450<small>/month</small></p>
+              <ul class="ticks">
+                <li>Everything in Bloom</li>
+                <li>Weekly 1-on-1 training</li>
+                <li>Wellness coaching</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="signup" class="section alt">
+        <div class="container narrow">
+          <h2>Join Bloom</h2>
+          <p>
+            Fill in your details and we'll contact you to complete your
+            membership.
+          </p>
+          <form id="joinForm" novalidate>
+            <div class="field">
+              <label for="name">Full name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                required
+              />
+              <span class="error" id="nameErr" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+              />
+              <span class="error" id="emailErr" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                autocomplete="tel"
+                required
+              />
+              <span class="error" id="phoneErr" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="plan">Membership plan</label>
+              <select id="plan" name="plan" required>
+                <option value="">Choose a plan</option>
+                <option>Starter - GH₵150</option>
+                <option>Bloom - GH₵280</option>
+                <option>Elite - GH₵450</option>
+              </select>
+              <span class="error" id="planErr" role="alert"></span>
+            </div>
+            <div class="field check">
+              <input type="checkbox" id="terms" name="terms" required />
+              <label for="terms"
+                >I confirm this is a women-only gym and I agree to its
+                rules.</label
+              >
+              <span class="error" id="termsErr" role="alert"></span>
+            </div>
+            <button type="submit" class="btn">Join Now</button>
+            <p class="success" id="success" role="status" hidden></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container foot">
+        <p>&copy; 2026 Bloom Women's Gym</p>
+        <p>&ldquo;The strongest project you'll ever work on is you.&rdquo;</p>
+        <nav aria-label="Footer">
+          <a href="index.html">Home</a> <a href="join.html">Join</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
